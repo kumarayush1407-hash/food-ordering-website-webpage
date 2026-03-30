@@ -1,2 +1,7 @@
 /node_modules/
 
+/.parcel-cache/
+/dist/
+/app.js/
+/index.css/
+/index.html/

@@ -1,12 +1,32 @@
 {
   "name": "react-ashish",
   "version": "1.0.0",
-  "private": true,
+  "description": "This is web",
   "scripts": {
-    "start": "parcel INDEX.html"
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kumarayush1407-hash/NAMASTE-REACT"
+  },
+  "keywords": [],
+  "author": "AYUSH",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kumarayush1407-hash/NAMASTE-REACT"
+  },
+  "homepage": "https://github.com/kumarayush1407-hash/NAMASTE-REACT",
+  "devDependencies": {
+    "parcel": "^2.16.4",
+    "process": "0.11.10"
   },
   "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
-  }
+  },
+  "browserslist": [
+    "last 2 version"
+  ]
 }

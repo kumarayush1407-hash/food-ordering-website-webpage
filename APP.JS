@@ -1,18 +1,20 @@
-  const parent=React.createElement("div",{id:"parent"},
-  React.createElement("div",{id:"child"},[
-        React.createElement("h1",{},"I am h1 tag"),
-        React.createElement("h2",{},"I am h2 tag"),
-   ] ),
-   React.createElement("div",{id:"parent"},[
-        React.createElement("h1",{},"I am h1 tag"),
-        React.createElement("h2",{},"I am h2 tag"),
-] )   ,
-);  
- console.log(parent);
- const root=ReactDOM.createRoot(document.getElementById("root"));
- root.render(parent);
 
+import React from "react";
+import ReactDOM from "react-dom/client";
+//React.createElement => OBJECT => HTMLelement render
+//js code can be written btw{}
 
- /**const heading=React.createElement("h1",{id:"heading"},"hello world from react");
- const root=ReactDOM.createRoot(document.getElementById("root"));
- root.render(heading);*/
+//JSX   html like syntax or XML
+const Title = ()=>( <h1 id="heading"> Hello React from jsx🚀</h1>
+);
+const number=10000;
+const HeadingComponet=() =>(
+     <div id="container">
+     
+          <h2>{number}</h2>  
+          <Title/>
+          <h1 className="heading"> NAMASTE REACT FUNCTIONAL COMPONENT</h1>
+     </div>
+);
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(<HeadingComponet/>);
