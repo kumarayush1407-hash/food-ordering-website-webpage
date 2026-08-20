@@ -2,6 +2,7 @@
 
 /.parcel-cache/
 /dist/
-/app.js/
-/index.css/
-/index.html/
+app.js
+package-lock.json
+package.json
+README.md
